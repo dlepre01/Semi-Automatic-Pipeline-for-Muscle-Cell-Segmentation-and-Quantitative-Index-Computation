@@ -224,7 +224,8 @@ The full implementation is currently not publicly released due to ongoing resear
 
 ## Author
 
-Daniele Lepre & Alice Anna Maria Brunazzi
+Daniele Lepre 
+
 Master’s Degree in Data Science  
 University of Milano-Bicocca  
 Academic Year 2024–2025
